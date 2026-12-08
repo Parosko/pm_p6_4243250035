@@ -53,17 +53,12 @@ class HalamanTentang extends StatelessWidget {
             ),
           ),
           const ListTile(
-            leading: Icon(Icons.devices_outlined),
-            title: Text('Tampilan Responsif'),
+            leading: Icon(Icons.info_outlined),
+            title: Text('Disclaimer'),
             subtitle: Text(
-              'Menyesuaikan jumlah kolom grid, susunan halaman detail, dan '
-              'navigasi untuk layar ponsel maupun tablet.',
+              'Informasi yang ditampilkan mungkin belum yang terbaru'
+              ' silahkan cek sumber terpercaya lainnya untuk konfirmasi.',
             ),
-          ),
-          const ListTile(
-            leading: Icon(Icons.school_outlined),
-            title: Text('Tugas Rutin 6'),
-            subtitle: Text('Mata Kuliah Pemrograman Mobile'),
           ),
         ],
       ),
